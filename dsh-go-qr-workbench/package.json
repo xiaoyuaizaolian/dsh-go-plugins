@@ -1,0 +1,89 @@
+{
+  "name": "dsh-go-qr-workbench",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "二维码工作台：把文本生成二维码在面板展示，选图片识别二维码（PNG/JPG）。",
+  "keywords": [
+    "dsh-go",
+    "qrcode",
+    "二维码",
+    "qr",
+    "scan"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "二维码工作台",
+      "en": "QR Workbench"
+    },
+    "icon": "qr",
+    "wants": [
+      "clipboard",
+      "draft"
+    ],
+    "capabilities": [
+      "files"
+    ],
+    "contributes": {
+      "composer.tools": [
+        {
+          "id": "qr-gen",
+          "label": {
+            "zh": "生成二维码",
+            "en": "Make QR"
+          },
+          "icon": "qr"
+        },
+        {
+          "id": "qr-scan",
+          "label": {
+            "zh": "识别二维码",
+            "en": "Scan QR"
+          },
+          "icon": "image",
+          "requires": [
+            "files"
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "id": "qr",
+          "title": {
+            "zh": "二维码工作台",
+            "en": "QR Workbench"
+          },
+          "icon": "qr",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "jsqr": "^1.4.0",
+    "pngjs": "^7.0.0",
+    "jpeg-js": "^0.4.4"
+  }
+}

@@ -1,0 +1,4 @@
+# id: any unique id; name: must equal "name" in package.json.
+- insert:
+    - id: dsh-go-quick-notes
+      name: dsh-go-quick-notes

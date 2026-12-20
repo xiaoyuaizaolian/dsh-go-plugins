@@ -1,0 +1,80 @@
+{
+  "name": "dsh-go-quick-notes",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "速记便签：把剪贴板/输入框文字或 AI 回复一键存成便签，面板查看、复制、删除。",
+  "keywords": [
+    "dsh-go",
+    "notes",
+    "便签",
+    "速记",
+    "memo"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "速记便签",
+      "en": "Quick Notes"
+    },
+    "icon": "note",
+    "wants": [
+      "clipboard",
+      "draft",
+      "message"
+    ],
+    "contributes": {
+      "composer.tools": [
+        {
+          "id": "note-add",
+          "label": {
+            "zh": "记便签",
+            "en": "Add note"
+          },
+          "icon": "note"
+        }
+      ],
+      "message.actions": [
+        {
+          "id": "note-save",
+          "label": {
+            "zh": "存便签",
+            "en": "Save note"
+          },
+          "icon": "save"
+        }
+      ],
+      "panels": [
+        {
+          "id": "notes",
+          "title": {
+            "zh": "速记便签",
+            "en": "Quick Notes"
+          },
+          "icon": "note",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}

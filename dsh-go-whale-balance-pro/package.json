@@ -1,0 +1,63 @@
+{
+  "name": "dsh-go-whale-balance-pro",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "小鲸鱼余额 Pro：多 DeepSeek API Key 余额汇总、低余额提醒、今日消耗估算。",
+  "keywords": [
+    "dsh-go",
+    "deepseek",
+    "balance",
+    "余额",
+    "quota",
+    "pro"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "小鲸鱼余额 Pro",
+      "en": "Whale Balance Pro"
+    },
+    "icon": "wallet",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "whale-pro-strip",
+          "icon": "wallet",
+          "panel": "balance-pro"
+        }
+      ],
+      "panels": [
+        {
+          "id": "balance-pro",
+          "title": {
+            "zh": "小鲸鱼余额 Pro",
+            "en": "Whale Balance"
+          },
+          "icon": "wallet",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}

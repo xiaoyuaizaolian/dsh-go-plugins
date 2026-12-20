@@ -1,0 +1,62 @@
+{
+  "name": "dsh-go-pomodoro",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "番茄钟：输入框上方倒计时，25 分钟专注 / 5 分钟休息，面板统计今日完成数。",
+  "keywords": [
+    "dsh-go",
+    "pomodoro",
+    "番茄钟",
+    "focus",
+    "timer"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "番茄钟",
+      "en": "Pomodoro"
+    },
+    "icon": "clock",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "pomodoro-strip",
+          "icon": "clock",
+          "panel": "pomodoro"
+        }
+      ],
+      "panels": [
+        {
+          "id": "pomodoro",
+          "title": {
+            "zh": "番茄钟",
+            "en": "Pomodoro"
+          },
+          "icon": "clock",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}
