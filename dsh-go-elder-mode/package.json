@@ -1,0 +1,53 @@
+{
+  "name": "dsh-go-elder-mode",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "长辈模式：一键生成「大字 + 慢讲 + 简单话」场景包——系统 ui.json 主题建议 + 对话开场提示词 + 朗读习惯清单，帮长辈一键调好 AI。",
+  "keywords": [
+    "dsh-go",
+    "长辈",
+    "无障碍",
+    "大字",
+    "朗读",
+    "elder",
+    "accessibility"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "长辈模式",
+      "en": "Elder Mode"
+    },
+    "icon": "home",
+    "contributes": {
+      "composer.strip": [
+        { "id": "elder-strip", "icon": "home", "panel": "elder-mode" }
+      ],
+      "panels": [
+        {
+          "id": "elder-mode",
+          "title": { "zh": "长辈模式", "en": "Elder Mode" },
+          "icon": "home",
+          "placement": ["session.tab", "features", "chat.panel"]
+        }
+      ]
+    }
+  }
+}
