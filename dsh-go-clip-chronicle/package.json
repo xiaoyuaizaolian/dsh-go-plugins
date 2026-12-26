@@ -1,0 +1,74 @@
+{
+  "name": "dsh-go-clip-chronicle",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "剪贴板编年：把剪贴板内容一键存入本机历史（可清空、只留最近 20 条），面板可回看与复制。",
+  "keywords": [
+    "dsh-go",
+    "剪贴板",
+    "历史",
+    "clipboard"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "剪贴板编年",
+      "en": "Clip Chronicle"
+    },
+    "icon": "copy",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "clip-chronicle-strip",
+          "icon": "copy",
+          "panel": "clip-chronicle"
+        }
+      ],
+      "panels": [
+        {
+          "id": "clip-chronicle",
+          "title": {
+            "zh": "剪贴板编年",
+            "en": "Clip Chronicle"
+          },
+          "icon": "copy",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ],
+      "composer.actions": [
+        {
+          "id": "save-clip",
+          "label": {
+            "zh": "存剪贴板",
+            "en": "Save clip"
+          },
+          "icon": "copy"
+        }
+      ]
+    },
+    "wants": [
+      "clipboard"
+    ]
+  }
+}
