@@ -1,0 +1,62 @@
+{
+  "name": "dsh-go-plugin-health",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "插件体检：检查已装插件的包完整性（必备字段、lib 入口、bundle patch、engines 声明、重复包名），给出健康分与问题清单。",
+  "keywords": [
+    "dsh-go",
+    "插件",
+    "体检",
+    "健康",
+    "health"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "插件体检",
+      "en": "Plugin Health"
+    },
+    "icon": "puzzle",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "plugin-health-strip",
+          "icon": "puzzle",
+          "panel": "plugin-health"
+        }
+      ],
+      "panels": [
+        {
+          "id": "plugin-health",
+          "title": {
+            "zh": "插件体检",
+            "en": "Plugin Health"
+          },
+          "icon": "puzzle",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}
