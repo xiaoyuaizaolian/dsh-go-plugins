@@ -1,0 +1,63 @@
+{
+  "name": "dsh-go-secret-guard",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "密钥体检：扫描本机 dsh-go 数据文件是否误存 API Key、Cookie、令牌等敏感串，只报位置不回显内容。",
+  "keywords": [
+    "dsh-go",
+    "密钥",
+    "安全",
+    "体检",
+    "secret",
+    "安全"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "密钥体检",
+      "en": "Secret Guard"
+    },
+    "icon": "warning",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "secret-guard-strip",
+          "icon": "warning",
+          "panel": "secret-guard"
+        }
+      ],
+      "panels": [
+        {
+          "id": "secret-guard",
+          "title": {
+            "zh": "密钥体检",
+            "en": "Secret Guard"
+          },
+          "icon": "warning",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}
