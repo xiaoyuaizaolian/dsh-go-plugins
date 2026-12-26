@@ -1,0 +1,65 @@
+{
+  "name": "dsh-go-cost-light",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "成本红绿灯：发送前根据输入长度与所选模型预估本次 token 消耗与相对成本，绿/黄/红三色提示。",
+  "keywords": [
+    "dsh-go",
+    "cost",
+    "成本",
+    "token",
+    "预估",
+    "红绿灯",
+    "cost-light"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "成本红绿灯",
+      "en": "Cost Light"
+    },
+    "icon": "coin",
+    "wants": ["draft"],
+    "contributes": {
+      "composer.actions": [
+        {
+          "id": "cost-check",
+          "label": { "zh": "成本预检", "en": "Cost check" },
+          "icon": "coin"
+        }
+      ],
+      "composer.strip": [
+        {
+          "id": "cost-light-strip",
+          "icon": "coin",
+          "panel": "cost-light"
+        }
+      ],
+      "panels": [
+        {
+          "id": "cost-light",
+          "title": { "zh": "成本红绿灯", "en": "Cost Light" },
+          "icon": "coin",
+          "placement": ["session.tab", "features", "chat.panel"]
+        }
+      ]
+    }
+  }
+}
