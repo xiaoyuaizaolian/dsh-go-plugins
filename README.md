@@ -24,6 +24,27 @@
 | [决定/承诺卡](./dsh-go-promise-cards/README.md) | `dsh-go-promise-cards` | 长按收藏「定下的决定 / AI 承诺」，可回查打勾、复制核对 |
 | [电量/时段档位](./dsh-go-power-mode/README.md) | `dsh-go-power-mode` | 深夜低峰自动建议高档、白天建议省档 Flash，一键复制模型片段 |
 | [长辈模式](./dsh-go-elder-mode/README.md) | `dsh-go-elder-mode` | 一键生成大字/朗读/大白话场景包：设置清单 + 提示词 + 子女指南 |
+| [发布体检](./dsh-go-release-lint/README.md) | `dsh-go-release-lint` | 插件发布质量体检：必备字段、entry、bundle patch、engines、README 安装命令、敏感文件，评分 + 建议 |
+| [峰谷行情](./dsh-go-peak-calendar/README.md) | `dsh-go-peak-calendar` | 当前时段（低峰/平峰/高峰）、距下一低峰倒计时、记录每日实测倍率 |
+| [承诺到期](./dsh-go-promise-due/README.md) | `dsh-go-promise-due` | 读承诺卡数据，提醒超过阈值仍未结的承诺，可复制提醒 |
+| [一句话日报](./dsh-go-daily-brief/README.md) | `dsh-go-daily-brief` | 汇总今日预检/未结承诺/座位分/档位，生成可复制日报 |
+| [座位治理](./dsh-go-seat-cleaner/README.md) | `dsh-go-seat-cleaner` | 读座位体检结果生成治理清单：冲突保留、悬空引用处理、重复取舍 |
+| [长辈守护](./dsh-go-elder-guard/README.md) | `dsh-go-elder-guard` | 长辈模式配套防骗守护卡：5 条要点一键复制 |
+| [模型行情榜](./dsh-go-model-market/README.md) | `dsh-go-model-market` | 内置模型倍率参考表按性价比排序，记录今日推荐 |
+| [每日预算](./dsh-go-token-budget/README.md) | `dsh-go-token-budget` | 按今日预检用量显示预算进度与剩余，超支提醒 |
+| [界面快照](./dsh-go-ui-snapshot/README.md) | `dsh-go-ui-snapshot` | 对 ui.json 做只读快照（哈希/大小/顶层字段），保留最近 10 份 |
+| [插件体检](./dsh-go-plugin-health/README.md) | `dsh-go-plugin-health` | 已装插件包完整性体检：入口、清单、重复安装，健康分 |
+| [报错词典](./dsh-go-error-glossary/README.md) | `dsh-go-error-glossary` | 常见错误码人话解释 + 怎么办，一键复制 |
+| [密钥体检](./dsh-go-secret-guard/README.md) | `dsh-go-secret-guard` | 扫描本机文件是否误存 API Key/令牌，只报位置、不回显值 |
+| [备份提醒](./dsh-go-backup-reminder/README.md) | `dsh-go-backup-reminder` | 记录上次备份时间，超过间隔在状态条提醒 |
+| [提问教练](./dsh-go-ask-coach/README.md) | `dsh-go-ask-coach` | 3 个提问模板（日常/写代码/学知识），复制照着填 |
+| [会话计时](./dsh-go-session-timer/README.md) | `dsh-go-session-timer` | 输入框上方显示已用时长，可开始/暂停/重置 |
+| [护眼提醒](./dsh-go-eye-guard/README.md) | `dsh-go-eye-guard` | 20-20-20 法则：连续使用 20 分钟提醒看远处 20 秒 |
+| [剪贴板编年](./dsh-go-clip-chronicle/README.md) | `dsh-go-clip-chronicle` | 剪贴板一键存本机历史（最近 20 条），可回看与复制 |
+| [行动项提取](./dsh-go-action-extract/README.md) | `dsh-go-action-extract` | 长按 AI 回复提取待办句子成清单，可勾选完成 |
+| [操作速查卡](./dsh-go-shortcut-card/README.md) | `dsh-go-shortcut-card` | 胶囊/状态条/长按菜单/面板等常用操作速查 |
+| [分享卡片](./dsh-go-share-kit/README.md) | `dsh-go-share-kit` | 生成「我的插件 + 推荐项目」分享文本 |
+
 
 ## 安装
 
