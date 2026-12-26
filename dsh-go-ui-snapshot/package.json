@@ -1,0 +1,62 @@
+{
+  "name": "dsh-go-ui-snapshot",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "界面快照：对 ui.json 做只读快照（哈希/大小/顶层字段）并保留最近 10 份，可复制摘要用于排查或恢复前对照。",
+  "keywords": [
+    "dsh-go",
+    "界面",
+    "ui.json",
+    "快照",
+    "snapshot"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "界面快照",
+      "en": "UI Snapshot"
+    },
+    "icon": "camera",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "ui-snapshot-strip",
+          "icon": "camera",
+          "panel": "ui-snapshot"
+        }
+      ],
+      "panels": [
+        {
+          "id": "ui-snapshot",
+          "title": {
+            "zh": "界面快照",
+            "en": "UI Snapshot"
+          },
+          "icon": "camera",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}
