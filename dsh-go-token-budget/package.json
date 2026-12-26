@@ -1,0 +1,62 @@
+{
+  "name": "dsh-go-token-budget",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "每日预算：设置每日 token 预算，结合本机预检记录汇总今日用量，显示进度与剩余，超支时提醒。",
+  "keywords": [
+    "dsh-go",
+    "预算",
+    "额度",
+    "token",
+    "budget"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "每日预算",
+      "en": "Token Budget"
+    },
+    "icon": "wallet",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "token-budget-strip",
+          "icon": "wallet",
+          "panel": "token-budget"
+        }
+      ],
+      "panels": [
+        {
+          "id": "token-budget",
+          "title": {
+            "zh": "每日预算",
+            "en": "Token Budget"
+          },
+          "icon": "wallet",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}
