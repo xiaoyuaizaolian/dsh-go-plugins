@@ -1,0 +1,63 @@
+{
+  "name": "dsh-go-seat-doctor",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "座位体检：扫描已启用插件占用的界面座位（输入框状态条/面板/长按菜单），检测 id 冲突、重复功能、闲置座位，给出体检报告。",
+  "keywords": [
+    "dsh-go",
+    "seat",
+    "体检",
+    "插件管理",
+    "冲突检测",
+    "seat-doctor"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "座位体检",
+      "en": "Seat Doctor"
+    },
+    "icon": "stethoscope",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "seat-doctor-strip",
+          "icon": "stethoscope",
+          "panel": "seat-doctor"
+        }
+      ],
+      "panels": [
+        {
+          "id": "seat-doctor",
+          "title": {
+            "zh": "座位体检",
+            "en": "Seat Doctor"
+          },
+          "icon": "stethoscope",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}
