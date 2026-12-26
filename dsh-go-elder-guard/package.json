@@ -1,0 +1,62 @@
+{
+  "name": "dsh-go-elder-guard",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "长辈守护：生成长辈模式下的守护清单与防骗提醒卡（不给陌生人验证码、转账先问子女），可复制给长辈。",
+  "keywords": [
+    "dsh-go",
+    "长辈",
+    "守护",
+    "防骗",
+    "elder"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "长辈守护",
+      "en": "Elder Guard"
+    },
+    "icon": "heart",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "elder-guard-strip",
+          "icon": "heart",
+          "panel": "elder-guard"
+        }
+      ],
+      "panels": [
+        {
+          "id": "elder-guard",
+          "title": {
+            "zh": "长辈守护",
+            "en": "Elder Guard"
+          },
+          "icon": "heart",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}
