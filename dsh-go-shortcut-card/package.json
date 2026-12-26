@@ -1,0 +1,62 @@
+{
+  "name": "dsh-go-shortcut-card",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "操作速查卡：DSH Go 常用操作速查（胶囊/长按菜单/面板/插件安装/主题），一页看懂新功能在哪。",
+  "keywords": [
+    "dsh-go",
+    "速查",
+    "操作",
+    "新手指南",
+    "tips"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "操作速查卡",
+      "en": "Shortcut Card"
+    },
+    "icon": "list",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "shortcut-card-strip",
+          "icon": "list",
+          "panel": "shortcut-card"
+        }
+      ],
+      "panels": [
+        {
+          "id": "shortcut-card",
+          "title": {
+            "zh": "操作速查卡",
+            "en": "Shortcut Card"
+          },
+          "icon": "list",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}
