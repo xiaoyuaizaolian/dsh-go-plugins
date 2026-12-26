@@ -1,0 +1,61 @@
+{
+  "name": "dsh-go-share-kit",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "分享卡片：一键生成「我的 DSH Go 插件与推荐项目」分享文本，复制发给朋友安利。",
+  "keywords": [
+    "dsh-go",
+    "分享",
+    "推荐",
+    "share"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "分享卡片",
+      "en": "Share Kit"
+    },
+    "icon": "share",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "share-kit-strip",
+          "icon": "share",
+          "panel": "share-kit"
+        }
+      ],
+      "panels": [
+        {
+          "id": "share-kit",
+          "title": {
+            "zh": "分享卡片",
+            "en": "Share Kit"
+          },
+          "icon": "share",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}
