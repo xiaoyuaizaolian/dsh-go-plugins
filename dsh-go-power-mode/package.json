@@ -1,0 +1,52 @@
+{
+  "name": "dsh-go-power-mode",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "电量档位：按时段与手动档位推荐模型/推理强度档——深夜低峰用高档，白天/移动流量自动降档省额度。",
+  "keywords": [
+    "dsh-go",
+    "档位",
+    "省额度",
+    "峰谷",
+    "电量",
+    "power-mode"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "电量/时段档位",
+      "en": "Power Mode"
+    },
+    "icon": "clock",
+    "contributes": {
+      "composer.strip": [
+        { "id": "power-strip", "icon": "clock", "panel": "power-mode" }
+      ],
+      "panels": [
+        {
+          "id": "power-mode",
+          "title": { "zh": "电量/时段档位", "en": "Power Mode" },
+          "icon": "clock",
+          "placement": ["session.tab", "features", "chat.panel"]
+        }
+      ]
+    }
+  }
+}
