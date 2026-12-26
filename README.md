@@ -18,6 +18,12 @@
 | [速记便签](./dsh-go-quick-notes/README.md) | `dsh-go-quick-notes` | 把剪贴板/草稿/AI 回复存成便签，面板中点选放回输入框 |
 | [QQ机器人状态](./dsh-go-qq-agent-status/README.md) | `dsh-go-qq-agent-status` | 查看 QQ Agent 在线状态、模型、今日 Token、费用与缓存命中率 |
 | [B站追更](./dsh-go-bilibili-follow/README.md) | `dsh-go-bilibili-follow` | 关注的 UP 主有新投稿时提示，面板打开最新视频 |
+| [座位体检](./dsh-go-seat-doctor/README.md) | `dsh-go-seat-doctor` | 扫描插件座位占用：id 冲突、ui.json 悬空引用、疑似重复功能、健康分 |
+| [成本红绿灯](./dsh-go-cost-light/README.md) | `dsh-go-cost-light` | 发送前按输入长度与模型倍率预估 token/成本，🟢🟡🔴 三色提示 |
+| [链路健康](./dsh-go-link-health/README.md) | `dsh-go-link-health` | 豆包 Agent 网关稳定性可视化：成功率、失败分类、重试预算、保活倒计时 |
+| [决定/承诺卡](./dsh-go-promise-cards/README.md) | `dsh-go-promise-cards` | 长按收藏「定下的决定 / AI 承诺」，可回查打勾、复制核对 |
+| [电量/时段档位](./dsh-go-power-mode/README.md) | `dsh-go-power-mode` | 深夜低峰自动建议高档、白天建议省档 Flash，一键复制模型片段 |
+| [长辈模式](./dsh-go-elder-mode/README.md) | `dsh-go-elder-mode` | 一键生成大字/朗读/大白话场景包：设置清单 + 提示词 + 子女指南 |
 
 ## 安装
 
