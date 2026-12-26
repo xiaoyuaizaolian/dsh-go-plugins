@@ -1,0 +1,62 @@
+{
+  "name": "dsh-go-seat-cleaner",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "座位治理：读取座位体检结果，生成可执行的治理清单（冲突保留建议、悬空引用处理、重复功能取舍），可复制照做。",
+  "keywords": [
+    "dsh-go",
+    "座位",
+    "治理",
+    "冲突",
+    "cleaner"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "座位治理",
+      "en": "Seat Cleaner"
+    },
+    "icon": "wrench",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "seat-cleaner-strip",
+          "icon": "wrench",
+          "panel": "seat-cleaner"
+        }
+      ],
+      "panels": [
+        {
+          "id": "seat-cleaner",
+          "title": {
+            "zh": "座位治理",
+            "en": "Seat Cleaner"
+          },
+          "icon": "wrench",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}
