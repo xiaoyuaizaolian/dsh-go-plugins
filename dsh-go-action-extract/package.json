@@ -1,0 +1,75 @@
+{
+  "name": "dsh-go-action-extract",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "行动项提取：长按 AI 回复提取「要做的待办」（含记得/明天/需要等关键词），存成清单可勾完成。",
+  "keywords": [
+    "dsh-go",
+    "待办",
+    "行动项",
+    "提取",
+    "todo"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "行动项提取",
+      "en": "Action Extract"
+    },
+    "icon": "todo",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "action-extract-strip",
+          "icon": "todo",
+          "panel": "action-extract"
+        }
+      ],
+      "panels": [
+        {
+          "id": "action-extract",
+          "title": {
+            "zh": "行动项提取",
+            "en": "Action Extract"
+          },
+          "icon": "todo",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ],
+      "message.actions": [
+        {
+          "id": "extract-actions",
+          "label": {
+            "zh": "提取行动项",
+            "en": "Extract todo"
+          },
+          "icon": "todo"
+        }
+      ]
+    },
+    "wants": [
+      "message"
+    ]
+  }
+}
