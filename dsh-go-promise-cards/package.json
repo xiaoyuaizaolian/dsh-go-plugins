@@ -1,0 +1,85 @@
+{
+  "name": "dsh-go-promise-cards",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "决定/承诺卡：从对话里一键收藏「定下的决定」与「AI 承诺过的事」，之后可回查、核对，防止说过就忘。",
+  "keywords": [
+    "dsh-go",
+    "决定",
+    "承诺",
+    "卡片",
+    "回查",
+    "备忘",
+    "promise-cards"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "决定/承诺卡",
+      "en": "Promise Cards"
+    },
+    "icon": "bookmark",
+    "wants": [
+      "message"
+    ],
+    "contributes": {
+      "message.actions": [
+        {
+          "id": "save-decision",
+          "label": {
+            "zh": "存为决定卡",
+            "en": "Save call"
+          },
+          "icon": "bookmark"
+        },
+        {
+          "id": "save-promise",
+          "label": {
+            "zh": "存为承诺卡",
+            "en": "Save vow"
+          },
+          "icon": "pin"
+        }
+      ],
+      "composer.strip": [
+        {
+          "id": "promise-strip",
+          "icon": "bookmark",
+          "panel": "promise-cards"
+        }
+      ],
+      "panels": [
+        {
+          "id": "promise-cards",
+          "title": {
+            "zh": "决定/承诺卡",
+            "en": "Promise Cards"
+          },
+          "icon": "bookmark",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}
