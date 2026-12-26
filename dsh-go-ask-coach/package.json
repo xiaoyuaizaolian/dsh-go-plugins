@@ -1,0 +1,62 @@
+{
+  "name": "dsh-go-ask-coach",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "提问教练：把模糊问题改成清晰提问——提供「背景/目标/约束/期望格式」等模板，一键复制粘贴。",
+  "keywords": [
+    "dsh-go",
+    "提问",
+    "提示词",
+    "模板",
+    "coach"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "提问教练",
+      "en": "Ask Coach"
+    },
+    "icon": "lightbulb",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "ask-coach-strip",
+          "icon": "lightbulb",
+          "panel": "ask-coach"
+        }
+      ],
+      "panels": [
+        {
+          "id": "ask-coach",
+          "title": {
+            "zh": "提问教练",
+            "en": "Ask Coach"
+          },
+          "icon": "lightbulb",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}
