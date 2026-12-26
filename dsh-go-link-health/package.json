@@ -1,0 +1,64 @@
+{
+  "name": "dsh-go-link-health",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "链路健康：把本地网关的自适应稳定性数据可视化——健康分、重试预算、保活倒计时、最近掉线原因，状态条一眼可见。",
+  "keywords": [
+    "dsh-go",
+    "health",
+    "稳定性",
+    "重试",
+    "保活",
+    "链路",
+    "link-health"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "链路健康",
+      "en": "Link Health"
+    },
+    "icon": "chart",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "link-health-strip",
+          "icon": "chart",
+          "panel": "link-health"
+        }
+      ],
+      "panels": [
+        {
+          "id": "link-health",
+          "title": {
+            "zh": "链路健康",
+            "en": "Link Health"
+          },
+          "icon": "chart",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}
