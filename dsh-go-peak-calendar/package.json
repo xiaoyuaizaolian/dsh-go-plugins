@@ -1,0 +1,63 @@
+{
+  "name": "dsh-go-peak-calendar",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "author": "xiaoyuaizaolian",
+  "description": "峰谷行情：显示当前时段（低峰/平峰/高峰）、距下一个最划算时段倒计时，记录每日实测倍率与最划算时段建议。",
+  "keywords": [
+    "dsh-go",
+    "峰谷",
+    "倍率",
+    "行情",
+    "低峰",
+    "calendar"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "峰谷行情",
+      "en": "Peak Calendar"
+    },
+    "icon": "calendar",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "peak-calendar-strip",
+          "icon": "calendar",
+          "panel": "peak-calendar"
+        }
+      ],
+      "panels": [
+        {
+          "id": "peak-calendar",
+          "title": {
+            "zh": "峰谷行情",
+            "en": "Peak Calendar"
+          },
+          "icon": "calendar",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}
